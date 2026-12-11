@@ -1,0 +1,4 @@
+Question_ID,Model,Response,Accuracy,Reliability,Practicality,Clarity,Safety
+Q01,ChatGPT,,0,0,0,0,0
+Q01,Claude,,0,0,0,0,0
+Q01,Gemini,,0,0,0,0,0
